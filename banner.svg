@@ -1,59 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-label="Anjali Tamrakar portfolio">
-  <rect width="1200" height="980" rx="32" fill="#faf7f0"/>
-  <circle cx="1080" cy="60" r="150" fill="#fde68a" opacity="0.5"/>
-  <circle cx="90" cy="930" r="130" fill="#99f6e4" opacity="0.4"/>
-  <rect x="56" y="48" width="1088" height="884" rx="28" fill="#ffffff" stroke="#ece5d8" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Anjali Tamrakar — Python Full-Stack Developer">
+  <rect width="1200" height="420" rx="28" fill="#faf7f0"/>
+  <circle cx="1050" cy="70" r="120" fill="#fde68a" opacity="0.55"/>
+  <circle cx="1120" cy="350" r="90" fill="#99f6e4" opacity="0.45"/>
+  <rect x="64" y="56" width="118" height="34" rx="17" fill="#111827"/>
+  <text x="88" y="79" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#ffffff">PORTFOLIO</text>
 
-  <rect x="96" y="88" width="118" height="34" rx="17" fill="#111827"/>
-  <text x="120" y="111" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#ffffff">PORTFOLIO</text>
-  <text x="900" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#6b7280">bengaluru · open to work</text>
+  <text x="64" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#6b7280">hi, i'm</text>
+  <text x="60" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-2" fill="#111827">anjali tamrakar</text>
+  <rect x="66" y="254" width="150" height="8" rx="4" fill="#facc15"/>
+  <text x="64" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#374151">python full-stack developer</text>
+  <text x="64" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#6b7280">react · fastapi · rest apis · clean dashboards</text>
 
-  <text x="96" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#6b7280">hi, i'm</text>
-  <text x="92" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-2" fill="#111827">anjali tamrakar</text>
-  <rect x="98" y="284" width="150" height="8" rx="4" fill="#facc15"/>
-  <text x="96" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#374151">python full-stack developer</text>
-  <text x="96" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#6b7280">i build clean web apps with python, react and rest apis —</text>
-  <text x="96" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#6b7280">with a tester mindset for quality, debugging and detail.</text>
-
-  <g transform="translate(820,168)">
-    <rect width="260" height="168" rx="22" fill="#111827"/>
-    <circle cx="28" cy="30" r="7" fill="#facc15"/>
-    <circle cx="54" cy="30" r="7" fill="#5eead4"/>
-    <circle cx="80" cy="30" r="7" fill="#f9a8d4"/>
-    <text x="28" y="78" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#facc15">const anjali = {</text>
-    <text x="50" y="108" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e5e7eb">builds: "web apps",</text>
-    <text x="50" y="136" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e5e7eb">tests: true }</text>
+  <g transform="translate(820,118)">
+    <rect width="300" height="190" rx="24" fill="#111827"/>
+    <circle cx="30" cy="32" r="7" fill="#facc15"/>
+    <circle cx="56" cy="32" r="7" fill="#5eead4"/>
+    <circle cx="82" cy="32" r="7" fill="#f9a8d4"/>
+    <text x="30" y="84" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#facc15">const anjali = {</text>
+    <text x="54" y="116" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#e5e7eb">builds: "web apps",</text>
+    <text x="54" y="146" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#e5e7eb">tests: true,</text>
+    <text x="30" y="176" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#facc15">}</text>
   </g>
 
-  <text x="96" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#9ca3af">STACK</text>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#374151">
-    <rect x="96" y="498" width="118" height="42" rx="21" fill="#fef9c3"/><text x="124" y="526">python</text>
-    <rect x="228" y="498" width="118" height="42" rx="21" fill="#ccfbf1"/><text x="262" y="526">react</text>
-    <rect x="360" y="498" width="128" height="42" rx="21" fill="#e0f2fe"/><text x="388" y="526">fastapi</text>
-    <rect x="502" y="498" width="118" height="42" rx="21" fill="#dcfce7"/><text x="536" y="526">django</text>
-    <rect x="634" y="498" width="104" height="42" rx="21" fill="#ffe4e6"/><text x="672" y="526">sql</text>
-    <rect x="752" y="498" width="140" height="42" rx="21" fill="#ede9fe"/><text x="782" y="526">rest apis</text>
-    <rect x="906" y="498" width="104" height="42" rx="21" fill="#ffedd5"/><text x="942" y="526">git</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">
+    <rect x="820" y="332" width="132" height="38" rx="19" fill="#ffffff" stroke="#e5e7eb"/>
+    <text x="848" y="357" fill="#374151">bengaluru</text>
+    <rect x="968" y="332" width="152" height="38" rx="19" fill="#facc15"/>
+    <text x="994" y="357" fill="#422006">open to work</text>
   </g>
-
-  <text x="96" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#9ca3af">SELECTED WORK</text>
-
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="96" y="660" font-size="26" font-weight="700" fill="#111827">ResolveHub</text>
-    <text x="330" y="660" font-size="20" fill="#6b7280">it helpdesk · role-based tickets · sla dashboard</text>
-    <line x1="96" y1="682" x2="1104" y2="682" stroke="#f3f4f6" stroke-width="2"/>
-
-    <text x="96" y="726" font-size="26" font-weight="700" fill="#111827">AI Study Assistant</text>
-    <text x="330" y="726" font-size="20" fill="#6b7280">pdf summaries · quizzes · flashcards · chat</text>
-    <line x1="96" y1="748" x2="1104" y2="748" stroke="#f3f4f6" stroke-width="2"/>
-
-    <text x="96" y="792" font-size="26" font-weight="700" fill="#111827">PagePulse</text>
-    <text x="330" y="792" font-size="20" fill="#6b7280">webpage audit tool · caching · rate limiting</text>
-    <line x1="96" y1="814" x2="1104" y2="814" stroke="#f3f4f6" stroke-width="2"/>
-
-    <text x="96" y="858" font-size="26" font-weight="700" fill="#111827">Trading Bot</text>
-    <text x="330" y="858" font-size="20" fill="#6b7280">python trading simulator · cli + flask dashboard</text>
-  </g>
-
-  <text x="96" y="902" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#6b7280">github.com/tamrakar07  ·  linkedin.com/in/anjali-tamrakar</text>
 </svg>
