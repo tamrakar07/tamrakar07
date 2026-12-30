@@ -35,24 +35,13 @@
     <text x="76" y="138" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e0f2fe">"Python", "React",</text>
     <text x="76" y="166" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e0f2fe">"FastAPI", "SQL"]</text>
     <text x="52" y="196" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#fda4af">mindset = "build + test"</text>
-    <animateTransform attributeName="transform" type="translate" values="790,72;790,60;790,72" dur="5s" repeatCount="indefinite"/>
   </g>
 
   <text x="72" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="4" fill="#5eead4">HELLO WORLD, I'M</text>
   <text x="68" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Anjali Tamrakar</text>
   <rect x="72" y="192" width="210" height="7" rx="3.5" fill="url(#accent)"/>
 
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#fef08a">
-    <text x="72" y="252">Python Full-Stack Developer
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.28;0.34;0.94;1" dur="9s" repeatCount="indefinite"/>
-    </text>
-    <text x="72" y="252" opacity="0">React + FastAPI Builder
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.4;0.6;0.66;1" dur="9s" repeatCount="indefinite"/>
-    </text>
-    <text x="72" y="252" opacity="0">Builder with a Tester Mindset
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.94;1" dur="9s" repeatCount="indefinite"/>
-    </text>
-  </g>
+  <text x="72" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#fef08a">Python Full-Stack Developer</text>
 
   <text x="72" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ccfbf1">Clean APIs · Real dashboards · Production-style web apps</text>
 
