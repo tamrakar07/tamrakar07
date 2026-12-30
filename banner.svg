@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Anjali Tamrakar — Python Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06231f"/>
+      <stop offset="0.55" stop-color="#0b3b34"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="190" fill="#14b8a6" opacity="0.35" filter="url(#soft)"/>
+  <circle cx="90" cy="390" r="170" fill="#facc15" opacity="0.22" filter="url(#soft)"/>
+  <circle cx="1015" cy="330" r="86" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="1015" cy="330" r="54" fill="none" stroke="#facc15" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M0 352 C 220 292, 360 392, 600 336 S 980 258, 1200 318 L1200 420 L0 420 Z" fill="#04211d" opacity="0.55"/>
+
+  <!-- floating code card -->
+  <g transform="translate(790,72)">
+    <rect width="330" height="218" rx="18" fill="#071512" opacity="0.88"/>
+    <rect width="330" height="218" rx="18" fill="none" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <circle cx="28" cy="28" r="7" fill="#f87171"/>
+    <circle cx="52" cy="28" r="7" fill="#facc15"/>
+    <circle cx="76" cy="28" r="7" fill="#34d399"/>
+    <text x="102" y="34" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#99f6e4">anjali.py</text>
+    <text x="28" y="78" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#facc15">class</text>
+    <text x="86" y="78" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#ffffff">Developer:</text>
+    <text x="52" y="110" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#a7f3d0">stack = [</text>
+    <text x="76" y="138" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e0f2fe">"Python", "React",</text>
+    <text x="76" y="166" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e0f2fe">"FastAPI", "SQL"]</text>
+    <text x="52" y="196" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#fda4af">mindset = "build + test"</text>
+    <animateTransform attributeName="transform" type="translate" values="790,72;790,60;790,72" dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <text x="72" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="4" fill="#5eead4">HELLO WORLD, I'M</text>
+  <text x="68" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Anjali Tamrakar</text>
+  <rect x="72" y="192" width="210" height="7" rx="3.5" fill="url(#accent)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#fef08a">
+    <text x="72" y="252">Python Full-Stack Developer
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.28;0.34;0.94;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="252" opacity="0">React + FastAPI Builder
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.4;0.6;0.66;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="252" opacity="0">Builder with a Tester Mindset
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.94;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <text x="72" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ccfbf1">Clean APIs · Real dashboards · Production-style web apps</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
+    <rect x="72" y="328" width="150" height="40" rx="20" fill="#facc15"/>
+    <text x="99" y="354" fill="#422006">Bengaluru</text>
+    <rect x="238" y="328" width="190" height="40" rx="20" fill="none" stroke="#5eead4" stroke-width="2"/>
+    <text x="264" y="354" fill="#99f6e4">Open to relocate</text>
+    <rect x="444" y="328" width="168" height="40" rx="20" fill="none" stroke="#facc15" stroke-width="2"/>
+    <text x="474" y="354" fill="#fef08a">Open to work</text>
+  </g>
+</svg>

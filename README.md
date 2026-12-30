@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I'm Anjali Tamrakar
-
-### Python Full-Stack Developer · Bengaluru, India
+<img src="banner.svg" alt="Anjali Tamrakar — Python Full-Stack Developer" width="100%"/>
 
 I build clean, production-style web applications with **Python, React and REST APIs** —<br/>
 from database design and authentication to dashboards people actually enjoy using.
@@ -45,6 +43,61 @@ from database design and authentication to dashboards people actually enjoy usin
 **Also working with:** REST APIs · JWT Authentication · SQLAlchemy · Swagger/OpenAPI · Axios · Vite · Jira · Agile
 
 ## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ResolveHub
+**IT Helpdesk & Ticket Management**
+
+Role-based tickets, SLA tracking, comments, activity history and analytics dashboard.
+
+`React` `FastAPI` `SQLAlchemy` `JWT`
+
+[View project →](https://github.com/tamrakar07/resolvehub)
+
+</td>
+<td width="50%" valign="top">
+
+### AI Study Assistant
+**Learn faster from any PDF**
+
+Summaries, quizzes, flashcards, notes and chat powered by an LLM API.
+
+`React` `FastAPI` `Python` `LLM API`
+
+[View project →](https://github.com/tamrakar07/AI-Study-Assistant)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PagePulse
+**Webpage Audit Tool**
+
+Status, metadata, word count and response-time analysis with caching and rate limiting.
+
+`React` `FastAPI` `Vercel` `Render`
+
+[View project →](https://github.com/tamrakar07/page-pulse)
+
+</td>
+<td width="50%" valign="top">
+
+### Trading Bot
+**Crypto Trading Simulator**
+
+MARKET/LIMIT orders, validation, logging, CLI menu and Flask dashboard.
+
+`Python` `Flask` `CLI`
+
+[View project →](https://github.com/tamrakar07/trading-bot)
+
+</td>
+</tr>
+</table>
 
 ### [ResolveHub — IT Helpdesk & Ticket Management System](https://github.com/tamrakar07/resolvehub)
 Full-stack helpdesk where employees raise tickets, admins assign them, and agents resolve them.
